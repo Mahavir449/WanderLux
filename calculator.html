@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Estimate your holiday cost with the WanderLux Trip Cost Calculator.">
+
+    <title>Trip Cost Calculator | WanderLux</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">WanderLux</a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html" class="active">Trip Calculator</a></li>
+            <li><a href="appointment.html">Appointment</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+
+    <section class="page-banner">
+
+        <div>
+            <p class="section-label">Plan Your Budget</p>
+
+            <h1>Trip Cost Calculator</h1>
+
+            <p>
+                Enter your travel preferences to receive an estimated
+                holiday cost.
+            </p>
+        </div>
+
+    </section>
+
+
+    <section class="section reveal">
+
+        <div class="calculator-container">
+
+            <div class="section-heading">
+
+                <p class="section-label">Quick Estimate</p>
+
+                <h2>Calculate Your Trip Cost</h2>
+
+                <p>
+                    Select your destination, number of travellers,
+                    trip duration and preferred travel style.
+                </p>
+
+            </div>
+
+
+            <form id="tripCalculator">
+
+                <div class="form-group">
+
+                    <label for="destination">
+                        Destination
+                    </label>
+
+                    <select id="destination" required>
+
+                        <option value="">
+                            Select a destination
+                        </option>
+
+                        <option value="bali">
+                            Bali
+                        </option>
+
+                        <option value="paris">
+                            Paris
+                        </option>
+
+                        <option value="tokyo">
+                            Tokyo
+                        </option>
+
+                        <option value="maldives">
+                            Maldives
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="travellers">
+                        Number of Travellers
+                    </label>
+
+                    <input
+                        type="number"
+                        id="travellers"
+                        min="1"
+                        placeholder="e.g. 2"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="days">
+                        Number of Days
+                    </label>
+
+                    <input
+                        type="number"
+                        id="days"
+                        min="1"
+                        placeholder="e.g. 5"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="style">
+                        Travel Style
+                    </label>
+
+                    <select id="style" required>
+
+                        <option value="">
+                            Select travel style
+                        </option>
+
+                        <option value="budget">
+                            Budget
+                        </option>
+
+                        <option value="standard">
+                            Standard
+                        </option>
+
+                        <option value="luxury">
+                            Luxury
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn calculator-button">
+                    Calculate Cost
+                </button>
+
+            </form>
+
+
+            <div
+                id="calculatorResult"
+                class="calculator-result"
+                aria-live="polite">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <section class="section reveal">
+
+        <div class="section-heading">
+
+            <p class="section-label">How It Works</p>
+
+            <h2>Calculation Guide</h2>
+
+        </div>
+
+
+        <div class="feature-grid">
+
+            <div class="feature">
+
+                <h3>Destination Rate</h3>
+
+                <p>
+                    Each destination has a preset estimated
+                    daily travel cost.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>Travellers</h3>
+
+                <p>
+                    The estimate changes according to the
+                    number of people travelling.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>Duration</h3>
+
+                <p>
+                    Longer trips increase the estimated
+                    total travel cost.
+                </p>
+
+            </div>
+
+
+            <div class="feature">
+
+                <h3>Travel Style</h3>
+
+                <p>
+                    Budget, Standard and Luxury options
+                    use different cost multipliers.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+            <h3>WanderLux</h3>
+
+            <p>
+                Personalised travel planning for memorable journeys.
+            </p>
+        </div>
+
+
+        <div>
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="calculator.html">Trip Calculator</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+
+        <div>
+            <h3>Contact</h3>
+
+            <p>Melbourne, Victoria</p>
+            <p>Phone: (03) 9000 0000</p>
+            <p>Email: info@wanderlux.example</p>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 WanderLux Travel Agency.
+            All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
