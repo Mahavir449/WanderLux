@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+          content="Request a travel planning appointment with WanderLux Travel Agency.">
+
+    <title>Appointment | WanderLux Travel Agency</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <nav class="navbar">
+
+        <a href="index.html" class="logo">WanderLux</a>
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu">
+            ☰
+        </button>
+
+        <ul class="nav-links" id="navLinks">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="calculator.html">Trip Calculator</a></li>
+            <li><a href="appointment.html" class="active">Appointment</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+
+<main>
+
+    <section class="page-banner">
+
+        <div>
+            <p class="section-label">Travel Consultation</p>
+
+            <h1>Request an Appointment</h1>
+
+            <p>
+                Tell us about your travel plans and request a consultation
+                with a WanderLux travel consultant.
+            </p>
+        </div>
+
+    </section>
+
+
+    <section class="section reveal">
+
+        <div class="calculator-container">
+
+            <div class="section-heading">
+
+                <p class="section-label">Let's Plan Together</p>
+
+                <h2>Appointment Request Form</h2>
+
+                <p>
+                    Complete the form below and our team will
+                    review your travel consultation request.
+                </p>
+
+            </div>
+
+
+            <form id="appointmentForm" novalidate>
+
+                <div class="form-group">
+
+                    <label for="appointmentName">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="appointmentName"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentEmail">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="appointmentEmail"
+                        placeholder="example@email.com"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentPhone">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        id="appointmentPhone"
+                        placeholder="e.g. 0412 345 678"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentDate">
+                        Preferred Date
+                    </label>
+
+                    <input
+                        type="date"
+                        id="appointmentDate"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="appointmentMessage">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="appointmentMessage"
+                        rows="5"
+                        placeholder="Tell us about your destination, budget or travel preferences."
+                        required>
+                    </textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="btn calculator-button">
+                    Submit Appointment Request
+                </button>
+
+            </form>
+
+
+            <div
+                id="appointmentResult"
+                class="calculator-result"
+                aria-live="polite">
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <div class="footer-container">
+
+        <div>
+            <h3>WanderLux</h3>
+
+            <p>
+                Personalised travel planning for memorable journeys.
+            </p>
+        </div>
+
+
+        <div>
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="destinations.html">Destinations</a></li>
+                <li><a href="calculator.html">Trip Calculator</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+
+        <div>
+            <h3>Contact</h3>
+
+            <p>Melbourne, Victoria</p>
+            <p>Phone: (03) 9000 0000</p>
+            <p>Email: info@wanderlux.example</p>
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            &copy; 2026 WanderLux Travel Agency.
+            All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
